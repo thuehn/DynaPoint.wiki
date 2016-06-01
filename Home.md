@@ -2,7 +2,7 @@ Welcome to the dynapoint wiki!
 
 ## Development Questions:
 
-### Should DynaPoint be LUA or Ansi C ?
+**Should DynaPoint be LUA or Ansi C ?**
 
 Current DynaPoint CodebAse is based on lua scripts.
 Difference in size of dependencies is about:
@@ -14,4 +14,6 @@ Difference in size of dependencies is about:
 5403 May 28 09:56 bin/packages/mips_34kc/base/lua_5.1.5-1_mips_34kc.ipk
 ```
 
-### How to avoid the current workaround to call ubus notification via files/shellscript ?
+**How to avoid the current workaround to call ubus notification via files/shellscript ?**
+
+**Include device identifier within the freifunk-maintenance SSID, e.g. last 4 digits of the wifi mac adress**
