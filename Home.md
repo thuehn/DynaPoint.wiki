@@ -13,3 +13,5 @@ Difference in size of dependencies is about:
 6212 May 28 13:21 bin/packages/mips_34kc/base/libuci-lua_2016-03-31.1-1_mips_34kc.ipk
 5403 May 28 09:56 bin/packages/mips_34kc/base/lua_5.1.5-1_mips_34kc.ipk
 ```
+
+### How to avoid the current workaround to call ubus notification via files/shellscript ?
