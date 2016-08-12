@@ -1,6 +1,6 @@
 * logging
     * keep track, when AP was offline
-    * statistics
+    * statistics displayed in Luci
 * best default zeroconf ?
 * support multiple rules (support for dynapoint_rule 'my-custom-rule')
 * test for mesh-access (olsr/BATMAN)
